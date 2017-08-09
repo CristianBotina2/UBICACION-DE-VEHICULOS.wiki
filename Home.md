@@ -1,18 +1,33 @@
-UBICACION-DE-VEHICULOS 
+### UBICACIÓN-DE-VEHICULOS 
 
 [MEDICION DE DISTANCIAS](https://upcommons.upc.edu/bitstream/handle/2099.1/9440/Proyecto-final.pdf?sequence=1)
 
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/20750912_835416969965771_1060559261_n.jpg?oh=2deb57833a632921fd3c42bc9e2168ed&oe=598D12DC)
 
+### OBSERVACIÓN DE PUNTOS MUERTOS : Sensor de Ultrasonido 
 
+![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/20750830_1200663753413256_1652440798_n.png?oh=9491626af83ad4d86e2a67177a210b9f&oe=598DB624)
 
+SFR02 - 04
 
+###GPS ?
 
-TARJETA USADA
+### ESTADO DEL ARTE
+
+![](https://scontent-bog1-1.xx.fbcdn.net/v/t35.0-12/20747637_1200672476745717_532239614_o.png?oh=81dbece2fdaa03cd8f94927973738a07&oe=598DD30A)
+
+MARTA: Movilidad y Automoción con Redes de Transporte Avanzadas
+
+![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/20733064_10209837514396492_1338433054_n.png?oh=3c55c7014550ec63ba3ebba43d1cca7d&oe=598E0F21)
+
+### TARJETA USADA
 
 ![.](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/20750706_835413049966163_1352230297_n.png?oh=ea8237ca9fc6e5d62ab79629ed10436e&oe=598DF181)
 
 
-SENSOR RF
+### SENSOR RF
+Comunicación inalámbrica en Arduino con módulos RF 433MHz
 
+emisor FS1000A) y el receptor (XY-MK-5V) $6000 MAc.
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/20731386_835413886632746_1134725110_n.png?oh=3e6cbebc1bfb1c0487247033cb682f59&oe=598E181B)
+
