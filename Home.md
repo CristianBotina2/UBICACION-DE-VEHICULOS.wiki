@@ -10,7 +10,13 @@
 
 SFR02 - 04
 
-###GPS ?
+### GPS
+
+
+
+Error aprox. 0.5 km/h
+
+![](http://static.mercadoshops.com/modulo-gps-vk2828u7g5lf-antena-integrada_iZ88933098XsZ81411643XpZ1XfZ81411643-422557115-1XvZgrandexIM.jpg)
 
 ### ESTADO DEL ARTE
 
@@ -28,6 +34,6 @@ MARTA: Movilidad y Automoción con Redes de Transporte Avanzadas
 ### SENSOR RF
 Comunicación inalámbrica en Arduino con módulos RF 433MHz
 
-emisor FS1000A) y el receptor (XY-MK-5V) $6000 MAc.
+(emisor FS1000A) y el receptor (XY-MK-5V) $6000 MAc.
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/20731386_835413886632746_1134725110_n.png?oh=3e6cbebc1bfb1c0487247033cb682f59&oe=598E181B)
 
