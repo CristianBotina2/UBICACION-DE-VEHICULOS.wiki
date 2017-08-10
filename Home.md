@@ -17,7 +17,7 @@ SFR02 - 04
 Error aprox. 0.5 km/h
 
 ![](http://static.mercadoshops.com/modulo-gps-vk2828u7g5lf-antena-integrada_iZ88933098XsZ81411643XpZ1XfZ81411643-422557115-1XvZgrandexIM.jpg)
-
+$ 47.000
 ### ESTADO DEL ARTE
 
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t35.0-12/20747637_1200672476745717_532239614_o.png?oh=81dbece2fdaa03cd8f94927973738a07&oe=598DD30A)
