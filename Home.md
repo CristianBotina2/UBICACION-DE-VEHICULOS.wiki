@@ -44,7 +44,7 @@ Comunicación inalámbrica en Arduino con módulos RF 433MHz
 
 ***
 
-### Errores Presentados
+### * Errores Presentados
 ####  unable to open mmap file
 Este error se presentó al intentar cambiar la asignación de un pin en la Omega2+. Por ejemplo, al correr el código en la terminal de la omega:
 
@@ -54,7 +54,7 @@ se produjó el error _unable to open mmap file_.
 
 La causa del error es la versión del Firmware instalado en la Omega. En nuestro caso, se tenía instalado el b159. Posteriormente se llevó a cabo la actualización al b160, disponible en [Images Omega](http://repo.onion.io/omega2/images/)
 
-##### Actualización del Firmware
+##### ++ Actualización del Firmware
 Se puede llevar a cabo copiando el archivo descargado correspondiente al Firmware a instalar, a la Omega. Una vez copiado allí, se procede con la ejecución de la siguiente línea, en la terminal Omega:
 
 `sysupgrade omega2p-v0.1.10-b160.bin`
