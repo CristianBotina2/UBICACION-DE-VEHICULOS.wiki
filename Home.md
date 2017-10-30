@@ -1,5 +1,7 @@
 ## UBICACIÓN-DE-VEHICULOS 
 
+***
+
 ### Diagrama Bloques
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/20751448_1201028433376788_652374746_n.png?oh=c5edfc6ec9db2f568ba82013fcafcd43&oe=598E6E0F)
 
@@ -40,8 +42,10 @@ Comunicación inalámbrica en Arduino con módulos RF 433MHz
 (emisor FS1000A) y el receptor (XY-MK-5V) $6000 MAc.
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/20731386_835413886632746_1134725110_n.png?oh=3e6cbebc1bfb1c0487247033cb682f59&oe=598E181B)
 
+***
+
 ### Errores Presentados
-#### unable to open mmap file
+####  unable to open mmap file
 Este error se presentó al intentar cambiar la asignación de un pin en la Omega2+. Por ejemplo, al correr el código en la terminal de la omega:
 
 `omega2-ctrl gpiomux get`
@@ -51,3 +55,12 @@ se produjó el error _unable to open mmap file_.
 La causa del error es la versión del Firmware instalado en la Omega. En nuestro caso, se tenía instalado el b159. Posteriormente se llevó a cabo la actualización al b160, disponible en [Images Omega](http://repo.onion.io/omega2/images/)
 
 ##### Actualización del Firmware
+Se puede llevar a cabo copiando el archivo descargado correspondiente al Firmware a instalar, a la Omega. Una vez copiado allí, se procede con la ejecución de la siguiente línea, en la terminal Omega:
+
+`sysupgrade omega2p-v0.1.10-b160.bin`
+
+Lo anterior se llevó a cabo en la terminal de la omega, conectada a un computador por serial minicom. Aunque tambien es posible conectarse usando el wi-fi de la tarjeta, quizás la actualización del Firmware pueda deshabilitarlo en algún momento. 
+
+**Importante:** Asegurar la conexión de la tarjeta y su alimentación de voltaje, pues se pueden producir daños mientras se realiza la actualización
+
+Luego de aproximadamente 10 minutos, se puede verificar en la parte superior de la consola la vrsión instalada. Es posible que deba reinstalarse paquetes que no vienen con la configuración original.
