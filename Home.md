@@ -23,8 +23,8 @@ Para lo anterior se usarán dos módulos:
 
 
 
-### Sensor de Ultrasonido
-## Diagrama de flujo del funcionamiento del ultrasonido. 
+## Sensor de Ultrasonido
+### Diagrama de flujo del funcionamiento del ultrasonido. 
 
 ![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24171518_10210572979262654_659572113_n.jpg?oh=f1a0dbf2913cc45c602c95d658f499fc&oe=5A1CDB57)
 
