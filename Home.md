@@ -29,6 +29,9 @@ Para lo anterior se usarán dos módulos:
 
 ![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24171518_10210572979262654_659572113_n.jpg?oh=f1a0dbf2913cc45c602c95d658f499fc&oe=5A1CDB57)
 
+## Salida por minicom de los datos leidos del ultrasonido
+![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24099582_1271823542963943_16285869_n.png?oh=c37274716bdab0168aeb93df43058391&oe=5A1D6F56)
+
 
 ### GPS
 
