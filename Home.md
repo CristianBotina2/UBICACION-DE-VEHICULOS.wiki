@@ -8,6 +8,10 @@ Para lo anterior se usarán dos módulos:
 
 ![Sensor ultrasonido](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24099012_10210572443129251_1136525090_n.png?oh=9d6c5c3bdcbfdea13de3a066cd9d2acd&oe=5A1CC29C)
 
+- Para las otras mediciones, tanto la posición del vehículo como la velocidad a la que este vá, se usará el módulo 
+
+![Módulo GPS NEO 6M UBLOX](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24099042_10210572489770417_284671641_n.png?oh=089627af2307afa37499b53086aa54f0&oe=5A1CAE2E) 
+
 ***
 
 ### Diagrama Bloques
