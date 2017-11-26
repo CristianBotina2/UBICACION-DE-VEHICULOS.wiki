@@ -53,9 +53,15 @@ No obstante se han usado las siguientes funciones para leer los datos enviados p
 
 `msg_t 	sdRequestDataI (SerialDriver *sdp)`  `sdRead(sdp, b, n)`   `sdReadTimeout(sdp, b, n, t)`
 
-Se ha obtenido el primer caracter que suministra el GPS:
+Se ha obtenido el primer caracter que suministra el GPS con la función siguiente:
 
 ![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24099484_1271832102963087_671288920_n.png?oh=30c9989dc59af3fc3a958c2779bda0d8&oe=5A1DE25C)
+
+Para verificar el correcto funcionamiento del módulo GPS, se procedió a observar a través del osciloscopio los datos generados en el módulo:
+
+![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24099611_887708744736593_1385233390_n.jpg?oh=b20867885caef494492e19c370483356&oe=5A1D6A2F)
+
+En la anterior imagen se observa que el caracter empieza cuando se dá el flanco de bajada, la trama corresponde a 10 bits, dos de los cuales (primero y último) se usan para determinar cuando empieza y termina los bits correspondientes a un caracter, el primer caracter corresponde a  `0001001001`, el módulo envía primero el bit menos significativo, por lo cual la anterior trama corresponde (quitando los bit de los extremos que son los de inicio y final del caracter) el número `001001` que corresponde al signo $ primer caracter que envía el módulo.
 
 
 
