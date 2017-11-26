@@ -32,6 +32,8 @@ Para lo anterior se usarán dos módulos:
 ## Salida por minicom de los datos leidos del ultrasonido
 ![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24099582_1271823542963943_16285869_n.png?oh=c37274716bdab0168aeb93df43058391&oe=5A1D6F56)
 
+En la imagen anterior se observa el funcionamiento del sensor de ultrasonido para medir distancias, como se observa la salida está dada en cm, y funciona de acuerdo a los especificado.
+
 
 ## GPS
 
