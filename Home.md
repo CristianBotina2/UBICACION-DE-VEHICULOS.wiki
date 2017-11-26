@@ -5,6 +5,7 @@ El presente proyecto tiene por objetivo, el diseño y desarrollo de un sistema q
 Para lo anterior se usarán dos módulos:
 
 - Por una parte el sensor de ultrasonido Hc-sr04, para la medición de la distancia entre el vehículo principal y aquel que esté delante de este. 
+![sensor ultrasonido](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24098663_10210572430048924_614687904_n.png?oh=512ecf8ec3c0752a6f9450a4f1657d37&oe=5A1CAAAD)
 
 ***
 
