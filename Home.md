@@ -36,9 +36,11 @@ Para lo anterior se usarán dos módulos:
 ## GPS
 
 En este momento se está trabajando en la obtención de datos del modulo GPS, se ha tratado de obtenerlos haciendo uso de la capa de abstracción de hardware (hal), mediante el uso del periférico serial driver: 
+
 ![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24133768_1271828639630100_185132297_n.png?oh=5c66b9c2ae84927acc85a74a97d4b0a7&oe=5A1DC9BD) 
 
 La anterior máquina de estados describe el comportamiento del periférico, por lo que se inicializa el driver con la función:
+
 `sdStart (SerialDriver *sdp, const SerialConfig *config)`
 
 
