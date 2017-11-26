@@ -44,6 +44,20 @@ La anterior máquina de estados describe el comportamiento del periférico, por 
 `sdStart (SerialDriver *sdp, const SerialConfig *config)`
 
 
+Además la función:
+
+`sdStop (SerialDriver *sdp)`
+
+No obstante se han usado las siguientes funciones para leer los datos enviados por el GPS, pero no han surtido el efecto esperado:
+
+
+`msg_t 	sdRequestDataI (SerialDriver *sdp)`  `sdRead(sdp, b, n)`   `sdReadTimeout(sdp, b, n, t)`
+
+Se ha obtenido el primer caracter que suministra el GPS:
+
+![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24099484_1271832102963087_671288920_n.png?oh=30c9989dc59af3fc3a958c2779bda0d8&oe=5A1DE25C)
+
+
 
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/20733064_10209837514396492_1338433054_n.png?oh=3c55c7014550ec63ba3ebba43d1cca7d&oe=598E0F21)
 
