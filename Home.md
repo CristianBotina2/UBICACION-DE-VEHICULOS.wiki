@@ -17,26 +17,16 @@ Para lo anterior se usarán dos módulos:
 ***
 
 ### Diagrama Bloques
-![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/20751448_1201028433376788_652374746_n.png?oh=c5edfc6ec9db2f568ba82013fcafcd43&oe=598E6E0F)
 
 [MEDICION DE DISTANCIAS](https://upcommons.upc.edu/bitstream/handle/2099.1/9440/Proyecto-final.pdf?sequence=1)
 
-![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/20750912_835416969965771_1060559261_n.jpg?oh=2deb57833a632921fd3c42bc9e2168ed&oe=598D12DC)
+
 
 ### OBSERVACIÓN DE PUNTOS MUERTOS : Sensor de Ultrasonido 
 
-![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/20750830_1200663753413256_1652440798_n.png?oh=9491626af83ad4d86e2a67177a210b9f&oe=598DB624)
-
-SFR02 - 04
 
 ### GPS
 
-
-
-Error aprox. 0.5 km/h
-
-![](http://static.mercadoshops.com/modulo-gps-vk2828u7g5lf-antena-integrada_iZ88933098XsZ81411643XpZ1XfZ81411643-422557115-1XvZgrandexIM.jpg)
-$ 47.000
 ### ESTADO DEL ARTE
 
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t35.0-12/20747637_1200672476745717_532239614_o.png?oh=81dbece2fdaa03cd8f94927973738a07&oe=598DD30A)
@@ -46,6 +36,10 @@ MARTA: Movilidad y Automoción con Redes de Transporte Avanzadas
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/20733064_10209837514396492_1338433054_n.png?oh=3c55c7014550ec63ba3ebba43d1cca7d&oe=598E0F21)
 
 ### TARJETA USADA
+
+La tarjeta que se usa en el desarrollo del proyecto integra una tarjeta onion omega, y un microcontrolador STM32.
+
+![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24171529_10210572691575462_38516910_n.jpg?oh=699c5ead268145a4b152034eb22d0609&oe=5A1DED72)
 
 ![.](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/20750706_835413049966163_1352230297_n.png?oh=ea8237ca9fc6e5d62ab79629ed10436e&oe=598DF181)
 
