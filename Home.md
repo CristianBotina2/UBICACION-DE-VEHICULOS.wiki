@@ -16,11 +16,13 @@ Para lo anterior se usarán dos módulos:
 
 ***
 
-### Diagrama Bloques
+### Diagrama Bloques:
 
 ![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24133627_10210572881780217_1560010466_n.jpg?oh=a30f205101efea63232e2fdac67be5b2&oe=5A1CAE09)
 [MEDICION DE DISTANCIAS](https://upcommons.upc.edu/bitstream/handle/2099.1/9440/Proyecto-final.pdf?sequence=1)
 
+### Diagrama de bloques específico:
+![](https://scontent.fbog3-1.fna.fbcdn.net/v/t35.0-12/24167395_10210574309815917_182419922_o.jpg?oh=1735aacd081b9c31460e36013d970632&oe=5A1CBDCF)
 
 
 ## Sensor de Ultrasonido
