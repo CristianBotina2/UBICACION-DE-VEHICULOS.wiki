@@ -18,8 +18,7 @@ Para lo anterior se usarán dos módulos:
 
 ### Diagrama Bloques
 
-![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24133761_10210572819418658_1763747945_n.jpg?oh=391b4eff6e28ed07b2d671fdf63377da&oe=5A1DB56B)
-
+![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24133627_10210572881780217_1560010466_n.jpg?oh=a30f205101efea63232e2fdac67be5b2&oe=5A1CAE09)
 [MEDICION DE DISTANCIAS](https://upcommons.upc.edu/bitstream/handle/2099.1/9440/Proyecto-final.pdf?sequence=1)
 
 
