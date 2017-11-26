@@ -58,11 +58,11 @@ Se puede llevar a cabo copiando el archivo descargado correspondiente al Firmwar
 
 `sysupgrade omega2p-v0.1.10-b160.bin`
 
-Lo anterior se llevó a cabo en la terminal de la omega, conectada a un computador por serial minicom. Aunque tambien es posible conectarse usando el wi-fi de la tarjeta, quizás la actualización del Firmware pueda deshabilitarlo en algún momento. 
+Lo anterior se llevó a cabo en la terminal de la omega, conectada a un computador por serial minicom. Aunque también es posible conectarse usando el wi-fi de la tarjeta, quizás la actualización del Firmware pueda deshabilitarlo en algún momento. 
 
 **Importante:** Asegurar la conexión de la tarjeta y su alimentación de voltaje, pues se pueden producir daños mientras se realiza la actualización
 
-Luego de aproximadamente 10 minutos, se puede verificar en la parte superior de la consola la vrsión instalada. Es posible que deba reinstalarse paquetes que no vienen con la configuración original.  
+Luego de aproximadamente 10 minutos, se puede verificar en la parte superior de la consola la versión instalada. Es posible que deba reinstalarse paquetes que no vienen con la configuración original.  
 Más Info: *[omega2-ctrl gpiomux get" not working on Omega2+](https://community.onion.io/topic/1243/omega2-ctrl-gpiomux-get-not-working-on-omega2/2)  
 *[Known Firmware Issues](https://docs.onion.io/omega2-docs/known-firmware-issues.html#known-firmware-issues)  
 *[Fast-gpio invalid read access](http://community.onion.io/topic/1208/do_page_fault-sending-sigsegv-to-fast-gpio-for-invalid-read-access-from-00000600/5)  /*dos espacios = Salto de línea
