@@ -18,6 +18,8 @@ Para lo anterior se usarán dos módulos:
 
 ### Diagrama Bloques
 
+![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24133761_10210572819418658_1763747945_n.jpg?oh=391b4eff6e28ed07b2d671fdf63377da&oe=5A1DB56B)
+
 [MEDICION DE DISTANCIAS](https://upcommons.upc.edu/bitstream/handle/2099.1/9440/Proyecto-final.pdf?sequence=1)
 
 
@@ -27,11 +29,6 @@ Para lo anterior se usarán dos módulos:
 
 ### GPS
 
-### ESTADO DEL ARTE
-
-![](https://scontent-bog1-1.xx.fbcdn.net/v/t35.0-12/20747637_1200672476745717_532239614_o.png?oh=81dbece2fdaa03cd8f94927973738a07&oe=598DD30A)
-
-MARTA: Movilidad y Automoción con Redes de Transporte Avanzadas
 
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/20733064_10209837514396492_1338433054_n.png?oh=3c55c7014550ec63ba3ebba43d1cca7d&oe=598E0F21)
 
@@ -44,11 +41,6 @@ La tarjeta que se usa en el desarrollo del proyecto integra una tarjeta onion om
 ![.](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/20750706_835413049966163_1352230297_n.png?oh=ea8237ca9fc6e5d62ab79629ed10436e&oe=598DF181)
 
 
-### SENSOR RF
-Comunicación inalámbrica en Arduino con módulos RF 433MHz
-
-(emisor FS1000A) y el receptor (XY-MK-5V) $6000 MAc.
-![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/20731386_835413886632746_1134725110_n.png?oh=3e6cbebc1bfb1c0487247033cb682f59&oe=598E181B)
 
 ***
 
