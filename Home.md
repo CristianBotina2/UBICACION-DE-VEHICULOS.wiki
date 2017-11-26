@@ -1,6 +1,7 @@
 ## UBICACIÓN-DE-VEHIÍCULOS 
 
 El presente proyecto tiene por objetivo, el diseño y desarrollo de un sistema que pueda instalarse en un vehículo, principalmente para aquellos que prestan el servicio de rutas escolares. La idea es que el padre de familia o responsable del menor tenga acceso a información respecto a la ubicación del vehículo en cuestión (a través de GPS), además de la velocidad  y de la posición respecto a los demás automotores.
+![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24135200_10210572570292430_1546620979_n.png?oh=07b8d098cd9bc1a40f44ebe2f2171198&oe=5A1CD65C)
 
 
 Para lo anterior se usarán dos módulos:
