@@ -1,6 +1,6 @@
 ## UBICACIÓN-DE-VEHÍCULOS 
 
-##Problemática:
+# Problemática:
 
 Falta de conocimiento por parte de los padres acerca de la labor realizada por el conductor de la ruta escolar que transporta a sus hijos, es decir, si maneja de manera segura. Lo que ocasiona incertidumbre en cuanto a la seguridad de los menores.
 
