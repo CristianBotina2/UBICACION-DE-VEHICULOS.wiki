@@ -7,6 +7,14 @@ Falta de conocimiento por parte de los padres acerca de la labor realizada por e
 ## Características del sistema:
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24099788_10210580711655959_2001871292_n.jpg?oh=6862c19f02d8c4914578e9f199269c5a&oe=5A1F0B61)
 
+El sistema propuesto cuenta con las características que se mencionan a continuación:
+1. Permite ver el historial del recorrido en un celular o computador.
+1. Permite consultar el recorrido completado en el día (al finalizar la ruta)
+1. Incluye datos de interés:
+    * Posición recorrida en un mapa
+    * Ver si excedió la velocidad (más de 60 Km/h)
+    * Ver si se acercó demasiado a otro vehículo (distancia menor a 70 cm)  
+
 
 El presente proyecto tiene por objetivo, el diseño y desarrollo de un sistema que suministre información de la velocidad, ubicación y distancia de un vehículo, que pueda instalarse en el mismo, principalmente para aquellos que prestan el servicio de rutas escolares. La idea es que el padre de familia o responsable del menor tenga acceso a información respecto a estas variables, en su dispositivo móvil.
 ![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24135200_10210572570292430_1546620979_n.png?oh=07b8d098cd9bc1a40f44ebe2f2171198&oe=5A1CD65C)
