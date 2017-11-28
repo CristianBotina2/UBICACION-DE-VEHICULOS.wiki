@@ -1,10 +1,10 @@
 ## UBICACIÓN-DE-VEHÍCULOS 
 
-## Problemática:
+## PROBLEMÁTICA:
 
 Desconocimiento por parte de los padres acerca de si el conductor de la ruta escolar maneja de manera segura. Lo que ocasiona desconfianza en cuanto a la seguridad de los menores.
 
-## Características del producto:
+## CARACTERÍSTICAS DEL PRODUCTO:
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24099788_10210580711655959_2001871292_n.jpg?oh=6862c19f02d8c4914578e9f199269c5a&oe=5A1F0B61)
 
 El sistema propuesto cuenta con las características que se mencionan a continuación:
@@ -15,13 +15,8 @@ El sistema propuesto cuenta con las características que se mencionan a continua
     * Ver si excedió la velocidad (más de 60 Km/h)
     * Ver si se acercó demasiado a otro vehículo (distancia menor a 70 cm)  
 
-## Interfaz para el ususario:
 
-![](https://scontent-bog1-1.xx.fbcdn.net/v/t35.0-12/24140084_10210581216628583_1782997335_o.png?oh=7b507b589bcbea174ac66b1f0ed2b0e6&oe=5A1F1A64)
-
-En la imagen anterior se observa la interfaz a la cual tendrá acceso el usuario, en ella se puede observar un mapa en el cual se podrá visualizar la ruta que sigue el vehículo, por otro lado  dos indicadores que muestran las veces que excedio la velocidad, y que se acerco demasiado (más de 70 cm) al vehículo que está delante.
-
-## Problemáticas y limitaciones del producto:
+## PROBLEMÁTICA Y LIMITACIONES DEL PRODUCTO:
 
 * Demora en el paso de los datos.
 * Datos corruptos.
@@ -29,10 +24,10 @@ En la imagen anterior se observa la interfaz a la cual tendrá acceso el usuario
 * No captura de datos, o captura errónea del GPS, debido a condiciones climáticas, sitios (túneles, bajo puentes, etc.). 
 * El dispositivo sólo sirve para capturar información, no permite de manera directa controlar la manera en que maneja. 
 
-## Objetivo:
+## OBJETIVO:
 El presente proyecto tiene por objetivo, el diseño y desarrollo de un sistema que suministre información de la velocidad, ubicación y distancia de un vehículo, que pueda instalarse en el mismo, principalmente para aquellos que prestan el servicio de rutas escolares. La idea es que el padre de familia o responsable del menor tenga acceso a información respecto a estas variables, en su dispositivo móvil, o en un computador accediendo a una página web.
 
-## Diagrama general del funcionamiento:
+## DIAGRAMA GENERAL DEL FUNCIONAMIENTO:
 
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24133539_1272534699559494_1205787671_n.png?oh=dbec85cbd0e01bce1ce5ba5b9c2b1e76&oe=5A1F3B6B)
 
@@ -47,6 +42,12 @@ Además de lo anterior el sistema de vigilancia de rutas escolares (SVRE) podrá
 Para una correcta instalación del SVRE, el elemento descrito como módulo de control ( ver imagen ) deberá conectarse mediante un cargador de celular para vehículo. El módulo de censado de distancia deberá instalarse en la parte frontal del vehículo, preferiblemente sobre la defensa de este.
 
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24171763_10210586168232370_2041546571_n.jpg?oh=486f489c736db784d7340c5a8d7f876d&oe=5A20574F) 
+
+## INTERFAZ PARA EL USUARIO:
+
+![](https://scontent-bog1-1.xx.fbcdn.net/v/t35.0-12/24140084_10210581216628583_1782997335_o.png?oh=7b507b589bcbea174ac66b1f0ed2b0e6&oe=5A1F1A64)
+
+En la imagen anterior se observa la interfaz a la cual tendrá acceso el usuario, en ella se puede observar un mapa en el cual se podrá visualizar la ruta que sigue el vehículo, por otro lado  dos indicadores que muestran las veces que excedio la velocidad, y que se acerco demasiado (más de 70 cm) al vehículo que está delante.
 
 ### INSTRUCCIONES DE USO
 Para usar el dispositivo este debe estar encendido, esto se hace conectándolo a una fuente energía (cargador de 5 V para vehículo). El dispositivo una vez encendido estará tomando información de manera constante de la velocidad del vehículo, de la posición de este y de la distancia entre este y el vehículo que encuentre enfrente, así como también información acerca de la fecha y hora a la cual se tomaron dichos datos.  Para observar estos datos los usuarios podrán entrar desde sus dispositivos móviles o desde un computador a una plataforma online en la cual se podrá tener acceso a la información anteriormente mencionada. La interfaz de esta plataforma se mostrará más adelante.
@@ -64,7 +65,7 @@ Al adquirir este producto los mayores beneficiarios serán los pasajeros de la r
 
 
 
-## Módulos usados:
+# MÓDULOS USADOS:
 Para lo anterior se usarán dos módulos:
 
 - Por una parte el sensor de ultrasonido Hc-sr04, para la medición de la distancia entre el vehículo principal y aquel que esté delante de este. 
@@ -77,15 +78,15 @@ Para lo anterior se usarán dos módulos:
 
 ***
 
-### Diagrama Bloques:
+### DIAGRAMA DE BLOQUES:
 
 ![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24020174_10210574320496184_246945821_n.jpg?oh=f9d78058064f3f20a131cf6652349971&oe=5A1DF5D4)
 
-### Diagrama de bloques específico:
+### DIAGRAMA DE BLOQUES ESPECÍFICOS:
 ![](https://scontent.fbog3-1.fna.fbcdn.net/v/t35.0-12/24167395_10210574309815917_182419922_o.jpg?oh=1735aacd081b9c31460e36013d970632&oe=5A1CBDCF)
 
 
-## Ultrasonido
+## ULTRASONIDO
 ### Diagrama de flujo del funcionamiento del ultrasonido: 
 
 ![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24171518_10210572979262654_659572113_n.jpg?oh=f1a0dbf2913cc45c602c95d658f499fc&oe=5A1CDB57)
