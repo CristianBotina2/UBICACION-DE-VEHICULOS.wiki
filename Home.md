@@ -89,9 +89,9 @@ Para lo anterior se usarán dos módulos:
 
 
 ## ULTRASONIDO
-### Diagrama de flujo del funcionamiento del ultrasonido: 
+### Diagrama de flujo general del funcionamiento del ultrasonido: 
 
-![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24171518_10210572979262654_659572113_n.jpg?oh=f1a0dbf2913cc45c602c95d658f499fc&oe=5A1CDB57)
+![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24171518_10210572979262654_659572113_n.jpg?oh=33ebfe42e035c34e12d1e98daa37dfe9&oe=5A1F7E57)
 
 ### Diagrama de flujo específico del ultrasonido:
 
