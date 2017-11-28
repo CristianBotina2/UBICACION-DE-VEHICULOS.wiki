@@ -19,6 +19,8 @@ El sistema propuesto cuenta con las características que se mencionan a continua
 
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t35.0-12/24140084_10210581216628583_1782997335_o.png?oh=7b507b589bcbea174ac66b1f0ed2b0e6&oe=5A1F1A64)
 
+En la imagen anterior se observa la interfaz a la cual tendrá acceso el usuario, en ella se puede observar un mapa en el cual se podrá visualizar la ruta que sigue el vehículo, por otro lado  dos indicadores que muestran las veces que excedio la velocidad, y que se acerco demasiado (más de 70 cm) al vehículo que está delante.
+
 
 
 ## Objetivo:
