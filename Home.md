@@ -21,8 +21,13 @@ El sistema propuesto cuenta con las características que se mencionan a continua
 
 En la imagen anterior se observa la interfaz a la cual tendrá acceso el usuario, en ella se puede observar un mapa en el cual se podrá visualizar la ruta que sigue el vehículo, por otro lado  dos indicadores que muestran las veces que excedio la velocidad, y que se acerco demasiado (más de 70 cm) al vehículo que está delante.
 
+##Problemáticas y limitaciones del producto:
 
-
+* Demora en el paso de los datos.
+* Datos corruptos.
+* Lecturas erróneas por multitrayectorias, es decir, posibles obstaculizaciones que podrían generar lecturas inadecuadas del ultrasonido.
+* No captura de datos, o captura errónea del GPS, debido a condiciones climáticas, sitios (túneles, bajo puentes, etc.). 
+* El dispositivo sólo sirve para capturar información, no permite de manera directa controlar la manera en que maneja. 
 ## Objetivo:
 El presente proyecto tiene por objetivo, el diseño y desarrollo de un sistema que suministre información de la velocidad, ubicación y distancia de un vehículo, que pueda instalarse en el mismo, principalmente para aquellos que prestan el servicio de rutas escolares. La idea es que el padre de familia o responsable del menor tenga acceso a información respecto a estas variables, en su dispositivo móvil, o en un computador accediendo a una página web.
 
