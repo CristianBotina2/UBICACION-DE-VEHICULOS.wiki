@@ -98,7 +98,7 @@ En la imagen anterior se observa, los datos suministardos tanto por el ultrasoni
 `tamano` muestra la cantidad de bytes recibidos del GPS. Las demás variables son usadas para comprobar el funcionamientos de algunas partes del código.  
 
 
-## GPS
+## Periférico serial drive
 
 El módulo GPS suministra datos a través de protocolo serial, envía tramas de 1 byte para representar un carácter del códico ASCCI, dichas tramas son obtenidas haciendo uso de la capa de abstracción de hardware (hal), mediante el uso del periférico serial drive. 
 
