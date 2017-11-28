@@ -36,6 +36,25 @@ El presente proyecto tiene por objetivo, el diseño y desarrollo de un sistema q
 
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24133539_1272534699559494_1205787671_n.png?oh=dbec85cbd0e01bce1ce5ba5b9c2b1e76&oe=5A1F3B6B)
 
+## DESCRIPCIÓN DEL PRODUCTO:
+
+Este producto está conformado por dos elementos de los cuales uno estará ubicado en la parte frontal de vehículo; con este se medirá la distancia entre la ruta escolar y un vehículo que se encuentre delante de este. El otro elemento estará al interior de la ruta y permitirá medir la velocidad y la posición de esta, con lo cual se podrá conocer la posición de la ruta y las veces que esta supere el límite de velocidad. 
+
+Además de lo anterior el sistema de vigilancia de rutas escolares (SVRE) podrá comunicarse de manera inalámbrica con otros dispositivos, lo que le permitirá brindar información a los padres de los niños a través de sus teléfonos móviles o vía internet.
+
+### INSTRUCCIONES PARA INSTALACIÓN:
+
+Para una correcta instalación del SVRE, el elemento descrito como módulo de control ( ver imagen ) deberá conectarse mediante un cargador de celular para vehículo. El módulo de censado de distancia deberá instalarse en la parte frontal del vehículo, preferiblemente sobre la defensa de este.
+
+![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24171763_10210586168232370_2041546571_n.jpg?oh=486f489c736db784d7340c5a8d7f876d&oe=5A20574F) 
+
+###INSTRUCCIONES DE USO
+Para usar el dispositivo este debe estar encendido, esto se hace conectándolo a una fuente energía (cargador de 5 V para vehículo). El dispositivo una vez encendido estará tomando información de manera constante de la velocidad del vehículo, de la posición de este y de la distancia entre este y el vehículo que encuentre enfrente, así como también información acerca de la fecha y hora a la cual se tomaron dichos datos.  Para observar estos datos los usuarios podrán entran desde sus dispositivos móviles o desde un computador a una plataforma online en la cual se podrá tener acceso a la información anteriormente mencionada. La interfaz de esta plataforma se mostrará más adelante.
+
+
+
+
+
 ## Módulos usados:
 Para lo anterior se usarán dos módulos:
 
