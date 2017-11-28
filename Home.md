@@ -21,7 +21,7 @@ El sistema propuesto cuenta con las características que se mencionan a continua
 
 En la imagen anterior se observa la interfaz a la cual tendrá acceso el usuario, en ella se puede observar un mapa en el cual se podrá visualizar la ruta que sigue el vehículo, por otro lado  dos indicadores que muestran las veces que excedio la velocidad, y que se acerco demasiado (más de 70 cm) al vehículo que está delante.
 
-##Problemáticas y limitaciones del producto:
+## Problemáticas y limitaciones del producto:
 
 * Demora en el paso de los datos.
 * Datos corruptos.
