@@ -4,7 +4,7 @@
 
 Desconocimiento por parte de los padres acerca de si el conductor de la ruta escolar maneja de manera segura. Lo que ocasiona desconfianza en cuanto a la seguridad de los menores.
 
-## Características del sistema:
+## Características del producto:
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24099788_10210580711655959_2001871292_n.jpg?oh=6862c19f02d8c4914578e9f199269c5a&oe=5A1F0B61)
 
 El sistema propuesto cuenta con las características que se mencionan a continuación:
