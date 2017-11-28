@@ -21,9 +21,8 @@ El sistema propuesto cuenta con las características que se mencionan a continua
 
 ## Objetivo:
 El presente proyecto tiene por objetivo, el diseño y desarrollo de un sistema que suministre información de la velocidad, ubicación y distancia de un vehículo, que pueda instalarse en el mismo, principalmente para aquellos que prestan el servicio de rutas escolares. La idea es que el padre de familia o responsable del menor tenga acceso a información respecto a estas variables, en su dispositivo móvil, o en un computador accediendo a una página web.
-![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24135200_10210572570292430_1546620979_n.png?oh=07b8d098cd9bc1a40f44ebe2f2171198&oe=5A1CD65C)
 
-
+![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24133539_1272534699559494_1205787671_n.png?oh=dbec85cbd0e01bce1ce5ba5b9c2b1e76&oe=5A1F3B6B)
 
 ## Módulos usados:
 Para lo anterior se usarán dos módulos:
