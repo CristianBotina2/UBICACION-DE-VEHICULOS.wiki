@@ -48,8 +48,17 @@ Para una correcta instalación del SVRE, el elemento descrito como módulo de co
 
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24171763_10210586168232370_2041546571_n.jpg?oh=486f489c736db784d7340c5a8d7f876d&oe=5A20574F) 
 
-###INSTRUCCIONES DE USO
-Para usar el dispositivo este debe estar encendido, esto se hace conectándolo a una fuente energía (cargador de 5 V para vehículo). El dispositivo una vez encendido estará tomando información de manera constante de la velocidad del vehículo, de la posición de este y de la distancia entre este y el vehículo que encuentre enfrente, así como también información acerca de la fecha y hora a la cual se tomaron dichos datos.  Para observar estos datos los usuarios podrán entran desde sus dispositivos móviles o desde un computador a una plataforma online en la cual se podrá tener acceso a la información anteriormente mencionada. La interfaz de esta plataforma se mostrará más adelante.
+### INSTRUCCIONES DE USO
+Para usar el dispositivo este debe estar encendido, esto se hace conectándolo a una fuente energía (cargador de 5 V para vehículo). El dispositivo una vez encendido estará tomando información de manera constante de la velocidad del vehículo, de la posición de este y de la distancia entre este y el vehículo que encuentre enfrente, así como también información acerca de la fecha y hora a la cual se tomaron dichos datos.  Para observar estos datos los usuarios podrán entrar desde sus dispositivos móviles o desde un computador a una plataforma online en la cual se podrá tener acceso a la información anteriormente mencionada. La interfaz de esta plataforma se mostrará más adelante.
+
+### ESPECIFICACIONES Y COSTOS
+los dos elementos que componen el dispositivo tendrán un tamaño menor a 12 cm x 10 cm x 10 cm, el dispositivo se alimentará por medio de un adaptador DC que se conectará a la fuente de 12 V ubicada al interior del vehículo y tendrá un consumo menor a 10 W.
+Se estima que el costo del producto estará alrededor de USD 130.
+
+### POSIBLES BENEFICIARIOS
+Al adquirir este producto los mayores beneficiarios serán los pasajeros de la ruta escolar, ya que mediante este dispositivo se podrá brindar una mayor seguridad para estos a la hora de transportarse, debido a que se podrá vigilar la manera de conducir de los encargados de la ruta y por ende asegurarse de que estos lo harán de forma adecuada. De igual manera este dispositivo permitirá conocer a los padres si sus hijos se encuentran seguros mientras se están transportando ya que podrán conocer las veces que se cometa alguna infracción o imprudencia. Finalmente, las empresas prestadoras del servicio de rutas escolares podrían verse beneficiadas también ya que con el SVRE podrían dar un valor agregado a sus servicios.
+
+
 
 
 
