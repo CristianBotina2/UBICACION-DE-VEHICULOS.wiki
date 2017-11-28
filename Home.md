@@ -17,6 +17,8 @@ El sistema propuesto cuenta con las características que se mencionan a continua
 
 ## Interfaz para el ususario:
 
+![](https://scontent-bog1-1.xx.fbcdn.net/v/t35.0-12/24140084_10210581216628583_1782997335_o.png?oh=7b507b589bcbea174ac66b1f0ed2b0e6&oe=5A1F1A64)
+
 
 
 ## Objetivo:
