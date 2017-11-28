@@ -112,11 +112,7 @@ Para lo anterior se usarán dos módulos:
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24133456_10210581491675459_1645374346_n.jpg?oh=63f599211b8d251417f011d90b710a60&oe=5A1EB867)
 
 ### Diagrama de bloques del GPS:
-
-![](https://scontent-bog1-1.xx.fbcdn.net/v/t35.0-12/24169433_10210586329676406_1777355692_o.jpg?oh=d4f61378b3816c5c619a301e51dbdb76&oe=5A1F81A4)
-
-
-
+![](https://scontent-bog1-1.xx.fbcdn.net/v/t35.0-12/24197279_10210586343436750_119828856_o.jpg?oh=fad331109a71a8d41570678df4c9b00d&oe=5A2052FB)
 
 
 
