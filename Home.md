@@ -88,8 +88,9 @@ Para lo anterior se usarán dos módulos:
 
 
 
-## Salida por minicom de los datos leidos del ultrasonido
-![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24099582_1271823542963943_16285869_n.png?oh=c37274716bdab0168aeb93df43058391&oe=5A1D6F56)
+## Salida por minicom de los datos obtenidos:
+
+![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24171941_1272970562849241_824073674_n.png?oh=c7490b3b6381d2a1a68870f12eaab687&oe=5A1F7FB5)
 
 En la imagen anterior se observa el funcionamiento del sensor de ultrasonido para medir distancias, como se observa la salida está dada en cm, y funciona de acuerdo a los especificado.
 
