@@ -92,7 +92,10 @@ Para lo anterior se usarán dos módulos:
 
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24171941_1272970562849241_824073674_n.png?oh=c7490b3b6381d2a1a68870f12eaab687&oe=5A1F7FB5)
 
-En la imagen anterior se observa el funcionamiento del sensor de ultrasonido para medir distancias, como se observa la salida está dada en cm, y funciona de acuerdo a los especificado.
+En la imagen anterior se observa, los datos suministardos tanto por el ultrasonido y el GPS. 
+`distancia` hace referencia al valor de la distancia medida en cm por el ultrasonido, 
+`info` muestra los datos leidos serialmente del GPS (NMEA), 
+`tamano` muestra la cantidad de bytes recibidos del GPS. Las demás variables son usadas para comprobar el funcionamientos de algunas partes del código.  
 
 
 ## GPS
