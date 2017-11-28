@@ -80,7 +80,8 @@ En la imagen anterior se observa el funcionamiento del sensor de ultrasonido par
 
 ## GPS
 
-En este momento se está trabajando en la obtención de datos del modulo GPS, se ha tratado de obtenerlos haciendo uso de la capa de abstracción de hardware (hal), mediante el uso del periférico serial driver: 
+El módulo GPS suministra datos a través de protocolo serial, envía tramas de 1 byte para representar un carácter del códico ASCCI, dichas tramas son obtenidas haciendo uso de la capa de abstracción de hardware (hal), mediante el uso del periférico serial drive. 
+
 
 ![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24133768_1271828639630100_185132297_n.png?oh=5c66b9c2ae84927acc85a74a97d4b0a7&oe=5A1DC9BD) 
 
