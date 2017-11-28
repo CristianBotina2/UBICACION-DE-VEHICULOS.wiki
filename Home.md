@@ -47,7 +47,9 @@ En la imagen anterior se observa la interfaz a la cual tendrá acceso el usuario
 ### INSTRUCCIONES DE USO
 Para usar el dispositivo este debe estar encendido, esto se hace conectándolo a una fuente energía (cargador de 5 V para vehículo). El dispositivo una vez encendido estará tomando información de manera constante de la velocidad del vehículo, de la posición de este y de la distancia entre este y el vehículo que encuentre enfrente, así como también información acerca de la fecha y hora a la cual se tomaron dichos datos.  Para observar estos datos los usuarios podrán entrar desde sus dispositivos móviles o desde un computador a una plataforma online en la cual se podrá tener acceso a la información anteriormente mencionada. La interfaz de esta plataforma se mostrará más adelante.
 
-<img src="Imagenes Wiki/.png" width="200">
+<img src="Imagenes%20Wiki/.png" width="200">
+
+
 ![diagrama_flujo_usuario](./Imagenes Wiki/diagrama_flujo_usuario.png)
 
 ### ESPECIFICACIONES Y COSTOS
