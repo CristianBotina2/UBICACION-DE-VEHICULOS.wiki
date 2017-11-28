@@ -1,3 +1,4 @@
+# SVRE SISTEMA DE VIGILANCIA DE RUTAS ESCOLARES
 ## UBICACIÓN-DE-VEHÍCULOS 
 
 ## PROBLEMÁTICA:
@@ -66,8 +67,8 @@ Al adquirir este producto los mayores beneficiarios serán los pasajeros de la r
 
 
 
-
-# MÓDULOS USADOS:
+# DESCRIPCIÓN TÉCNICA DEL PRODUCTO:
+## MÓDULOS USADOS:
 Para lo anterior se usarán dos módulos:
 
 - Por una parte el sensor de ultrasonido Hc-sr04, para la medición de la distancia entre el vehículo principal y aquel que esté delante de este. 
