@@ -66,6 +66,11 @@ Para lo anterior se usarán dos módulos:
 
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24135313_10210585295250546_647241107_n.jpg?oh=1459abff889efe7c3327b2dc30d87135&oe=5A1F9B16)
 
+### Diagrama de bloques del ultrasonido:
+
+![](https://scontent-bog1-1.xx.fbcdn.net/v/t35.0-12/24169525_10210585384132768_1963950779_o.jpg?oh=eecf8311df9ed9044685d24c862f51dc&oe=5A206E34)
+
+
 ### Diagrama de flujo general del funcionamiento de GPS:
 
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24171777_10210581487075344_1691632452_n.jpg?oh=3efcf4cc425306681b4c1edd85d0b679&oe=5A1ED2FF)
