@@ -47,10 +47,7 @@ En la imagen anterior se observa la interfaz a la cual tendrá acceso el usuario
 ### INSTRUCCIONES DE USO
 Para usar el dispositivo este debe estar encendido, esto se hace conectándolo a una fuente energía (cargador de 5 V para vehículo). El dispositivo una vez encendido estará tomando información de manera constante de la velocidad del vehículo, de la posición de este y de la distancia entre este y el vehículo que encuentre enfrente, así como también información acerca de la fecha y hora a la cual se tomaron dichos datos.  Para observar estos datos los usuarios podrán entrar desde sus dispositivos móviles o desde un computador a una plataforma online en la cual se podrá tener acceso a la información anteriormente mencionada. La interfaz de esta plataforma se mostrará más adelante.
 
-<img src="./Imagenes%20Wiki/diagrama_flujo_general.png" width="200">
-
-
-![diagrama_flujo_usuario](./Imagenes%20Wiki/diagrama_flujo_general.png)
+![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24135346_888761101298024_236506_n.png?oh=1b45ff0c6dd5bdaca564e6720d31af16&oe=5A2037AC)
 
 ### ESPECIFICACIONES Y COSTOS
 los dos elementos que componen el dispositivo tendrán un tamaño menor a 12 cm x 10 cm x 10 cm, el dispositivo se alimentará por medio de un adaptador DC que se conectará a la fuente de 12 V ubicada al interior del vehículo y tendrá un consumo menor a 10 W.
@@ -86,9 +83,13 @@ Para lo anterior se usarán dos módulos:
 
 ***
 
-### DIAGRAMA DE BLOQUES GENERAL:
+## DIAGRAMA DE BLOQUES GENERAL:
 
 ![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24020174_10210574320496184_246945821_n.jpg?oh=f9d78058064f3f20a131cf6652349971&oe=5A1DF5D4)
+
+## DIAGRAMA DE FLUJO GENERAL:
+
+![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24135518_888761554631312_1015709414_n.png?oh=9c2ec8574ef9a47565a869b20023f2f8&oe=5A20883A)
 
 ## DIAGRAMAS de SENSORES:
 ![](https://scontent.fbog3-1.fna.fbcdn.net/v/t35.0-12/24167395_10210574309815917_182419922_o.jpg?oh=1735aacd081b9c31460e36013d970632&oe=5A1CBDCF)
