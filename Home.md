@@ -70,16 +70,22 @@ Para lo anterior se usarán dos módulos:
 
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t35.0-12/24169525_10210585384132768_1963950779_o.jpg?oh=eecf8311df9ed9044685d24c862f51dc&oe=5A206E34)
 
-
+## GPS
 ### Diagrama de flujo general del funcionamiento de GPS:
 
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24171777_10210581487075344_1691632452_n.jpg?oh=3efcf4cc425306681b4c1edd85d0b679&oe=5A1ED2FF)
 
-
-
 ### Diagrama de flujo específico del GPS:
 
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24133456_10210581491675459_1645374346_n.jpg?oh=63f599211b8d251417f011d90b710a60&oe=5A1EB867)
+
+### Diagrama de bloques del GPS:
+
+![](https://scontent-bog1-1.xx.fbcdn.net/v/t35.0-12/24169578_10210585409493402_648657022_o.jpg?oh=295d45bafac05bb9874f45065d7a5e5f&oe=5A1F830C)
+
+
+
+
 
 
 ## Salida por minicom de los datos leidos del ultrasonido
