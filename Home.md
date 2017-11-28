@@ -1,4 +1,4 @@
-# SVRE SISTEMA DE VIGILANCIA DE RUTAS ESCOLARES
+# SVRE - SISTEMA DE VIGILANCIA DE RUTAS ESCOLARES
 ## UBICACIÓN-DE-VEHÍCULOS 
 
 ## PROBLEMÁTICA:
@@ -81,20 +81,20 @@ Para lo anterior se usarán dos módulos:
 
 ***
 
-### DIAGRAMA DE BLOQUES:
+### DIAGRAMA DE BLOQUES GENERAL:
 
 ![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24020174_10210574320496184_246945821_n.jpg?oh=f9d78058064f3f20a131cf6652349971&oe=5A1DF5D4)
 
-### DIAGRAMA DE BLOQUES ESPECÍFICOS:
+## DIAGRAMAS de SENSORES:
 ![](https://scontent.fbog3-1.fna.fbcdn.net/v/t35.0-12/24167395_10210574309815917_182419922_o.jpg?oh=1735aacd081b9c31460e36013d970632&oe=5A1CBDCF)
 
 
-## ULTRASONIDO
-### Diagrama de flujo general del funcionamiento del ultrasonido: 
+### ULTRASONIDO
+#### Diagrama de flujo general del funcionamiento del ultrasonido: 
 
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24171518_10210572979262654_659572113_n.jpg?oh=33ebfe42e035c34e12d1e98daa37dfe9&oe=5A1F7E57)
 
-### Diagrama de flujo específico del ultrasonido:
+#### Diagrama de flujo específico del ultrasonido:
 
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24135313_10210585295250546_647241107_n.jpg?oh=1459abff889efe7c3327b2dc30d87135&oe=5A1F9B16)
 
@@ -102,16 +102,16 @@ Para lo anterior se usarán dos módulos:
 
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t35.0-12/24169525_10210585384132768_1963950779_o.jpg?oh=eecf8311df9ed9044685d24c862f51dc&oe=5A206E34)
 
-## GPS
-### Diagrama de flujo general del funcionamiento de GPS:
+### GPS
+#### Diagrama de flujo general del funcionamiento de GPS:
 
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24171777_10210581487075344_1691632452_n.jpg?oh=3efcf4cc425306681b4c1edd85d0b679&oe=5A1ED2FF)
 
-### Diagrama de flujo específico del GPS:
+#### Diagrama de flujo específico del GPS:
 
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24133456_10210581491675459_1645374346_n.jpg?oh=63f599211b8d251417f011d90b710a60&oe=5A1EB867)
 
-### Diagrama de bloques del GPS:
+#### Diagrama de bloques del GPS:
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t35.0-12/24197279_10210586343436750_119828856_o.jpg?oh=fad331109a71a8d41570678df4c9b00d&oe=5A2052FB)
 
 
