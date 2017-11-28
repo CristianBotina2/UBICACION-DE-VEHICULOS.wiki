@@ -15,6 +15,10 @@ El sistema propuesto cuenta con las características que se mencionan a continua
     * Ver si excedió la velocidad (más de 60 Km/h)
     * Ver si se acercó demasiado a otro vehículo (distancia menor a 70 cm)  
 
+## Interfaz para el ususario:
+
+
+
 ## Objetivo:
 El presente proyecto tiene por objetivo, el diseño y desarrollo de un sistema que suministre información de la velocidad, ubicación y distancia de un vehículo, que pueda instalarse en el mismo, principalmente para aquellos que prestan el servicio de rutas escolares. La idea es que el padre de familia o responsable del menor tenga acceso a información respecto a estas variables, en su dispositivo móvil, o en un computador accediendo a una página web.
 ![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24135200_10210572570292430_1546620979_n.png?oh=07b8d098cd9bc1a40f44ebe2f2171198&oe=5A1CD65C)
