@@ -20,13 +20,6 @@ El sistema propuesto cuenta con las características que se mencionan a continua
     * Ver si se acercó demasiado a otro vehículo (distancia menor a 70 cm)  
 
 
-## PROBLEMÁTICA Y LIMITACIONES DEL PRODUCTO:
-
-* Demora en el paso de los datos.
-* Datos corruptos.
-* Lecturas erróneas por multitrayectorias, es decir, posibles obstaculizaciones que podrían generar lecturas inadecuadas del ultrasonido.
-* No captura de datos, o captura errónea del GPS, debido a condiciones climáticas, sitios (túneles, bajo puentes, etc.). 
-* El dispositivo sólo sirve para capturar información, no permite de manera directa controlar la manera en que maneja. 
 
 ## OBJETIVO:
 El presente proyecto tiene por objetivo, el diseño y desarrollo de un sistema que suministre información de la velocidad, ubicación y distancia de un vehículo, que pueda instalarse en el mismo, principalmente para aquellos que prestan el servicio de rutas escolares. La idea es que el padre de familia o responsable del menor tenga acceso a información respecto a estas variables, en su dispositivo móvil, o en un computador accediendo a una página web.
@@ -61,6 +54,14 @@ Se estima que el costo del producto estará alrededor de USD 130.
 ### POSIBLES BENEFICIARIOS
 Al adquirir este producto los mayores beneficiarios serán los pasajeros de la ruta escolar, ya que mediante este dispositivo se podrá brindar una mayor seguridad para estos a la hora de transportarse, debido a que se podrá vigilar la manera de conducir de los encargados de la ruta y por ende asegurarse de que estos lo harán de forma adecuada. De igual manera este dispositivo permitirá conocer a los padres si sus hijos se encuentran seguros mientras se están transportando ya que podrán conocer las veces que se cometa alguna infracción o imprudencia. Finalmente, las empresas prestadoras del servicio de rutas escolares podrían verse beneficiadas también ya que con el SVRE podrían dar un valor agregado a sus servicios.
 
+
+## PROBLEMAS Y LIMITACIONES DEL PRODUCTO:
+
+* Demora en el paso de los datos.
+* Datos corruptos.
+* Lecturas erróneas por multitrayectorias, es decir, posibles obstaculizaciones que podrían generar lecturas inadecuadas del ultrasonido.
+* No captura de datos, o captura errónea del GPS, debido a condiciones climáticas, sitios (túneles, bajo puentes, etc.). 
+* El dispositivo sólo sirve para capturar información, no permite de manera directa controlar la manera en que maneja. 
 
 
 
