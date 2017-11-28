@@ -57,14 +57,19 @@ Para lo anterior se usarán dos módulos:
 ![](https://scontent.fbog3-1.fna.fbcdn.net/v/t35.0-12/24167395_10210574309815917_182419922_o.jpg?oh=1735aacd081b9c31460e36013d970632&oe=5A1CBDCF)
 
 
-## Sensor de Ultrasonido
+## Ultrasonido
 ### Diagrama de flujo del funcionamiento del ultrasonido: 
 
 ![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24171518_10210572979262654_659572113_n.jpg?oh=f1a0dbf2913cc45c602c95d658f499fc&oe=5A1CDB57)
 
+### Diagrama de flujo específico del ultrasonido:
+
+![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24135313_10210585295250546_647241107_n.jpg?oh=1459abff889efe7c3327b2dc30d87135&oe=5A1F9B16)
+
 ### Diagrama de flujo general del funcionamiento de GPS:
 
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24171777_10210581487075344_1691632452_n.jpg?oh=3efcf4cc425306681b4c1edd85d0b679&oe=5A1ED2FF)
+
 
 
 ### Diagrama de flujo específico del GPS:
