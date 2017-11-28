@@ -50,7 +50,7 @@ Para usar el dispositivo este debe estar encendido, esto se hace conectándolo a
 <img src="Imagenes%20Wiki/.png" width="200">
 
 
-![diagrama_flujo_usuario](./Imagenes Wiki/diagrama_flujo_usuario.png)
+![diagrama_flujo_usuario](./Imagenes%20Wiki/diagrama_flujo_usuario.png)
 
 ### ESPECIFICACIONES Y COSTOS
 los dos elementos que componen el dispositivo tendrán un tamaño menor a 12 cm x 10 cm x 10 cm, el dispositivo se alimentará por medio de un adaptador DC que se conectará a la fuente de 12 V ubicada al interior del vehículo y tendrá un consumo menor a 10 W.
