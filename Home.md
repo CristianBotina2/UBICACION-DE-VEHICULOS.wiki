@@ -55,9 +55,19 @@ Para lo anterior se usarán dos módulos:
 
 
 ## Sensor de Ultrasonido
-### Diagrama de flujo del funcionamiento del ultrasonido. 
+### Diagrama de flujo del funcionamiento del ultrasonido: 
 
 ![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24171518_10210572979262654_659572113_n.jpg?oh=f1a0dbf2913cc45c602c95d658f499fc&oe=5A1CDB57)
+
+### Diagrama de flujo general del funcionamiento de GPS:
+
+![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24171777_10210581487075344_1691632452_n.jpg?oh=3efcf4cc425306681b4c1edd85d0b679&oe=5A1ED2FF)
+
+
+### Diagrama de flujo específico del GPS:
+
+![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24133456_10210581491675459_1645374346_n.jpg?oh=63f599211b8d251417f011d90b710a60&oe=5A1EB867)
+
 
 ## Salida por minicom de los datos leidos del ultrasonido
 ![](https://scontent.fbog3-1.fna.fbcdn.net/v/t34.0-12/24099582_1271823542963943_16285869_n.png?oh=c37274716bdab0168aeb93df43058391&oe=5A1D6F56)
