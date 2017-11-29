@@ -34,9 +34,11 @@ Además de lo anterior el sistema de vigilancia de rutas escolares (SVRE) podrá
 
 ### INSTRUCCIONES PARA INSTALACIÓN:
 
-Para una correcta instalación del SVRE, el elemento descrito como módulo de control ( ver imagen ) deberá conectarse mediante un cargador de celular para vehículo. El módulo de censado de distancia deberá instalarse en la parte frontal del vehículo, preferiblemente sobre la defensa de este.
+Para una correcta instalación del SVRE, el elemento descrito como módulo de control ( ver imagen ) deberá conectarse mediante un cargador de celular para vehículo. El módulo de sensado de distancia deberá instalarse en la parte frontal del vehículo, preferiblemente sobre la defensa de este.
 
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24171763_10210586168232370_2041546571_n.jpg?oh=486f489c736db784d7340c5a8d7f876d&oe=5A20574F) 
+
+![](https://scontent-bog1-1.xx.fbcdn.net/v/t34.0-12/24171990_1273491969463767_1875365743_n.jpg?oh=8d5e3e1bf65d73a5c066e7021d72d4af&oe=5A2101A6)
 
 ## INTERFAZ PARA EL USUARIO:
 
